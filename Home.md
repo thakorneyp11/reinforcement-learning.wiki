@@ -24,6 +24,7 @@ note: most algorithm explanation is included in their PRs
   - ref: https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
 - Double Deep Q-Learning
 - Dueling Deep Q-Learning
+- N-step Deep Q-Learning
 - Dueling Double Deep Q-Learning
 - Self-Imitation Learning on Deep Q-Learning to increase the training speed
 
