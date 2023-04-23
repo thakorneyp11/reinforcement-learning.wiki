@@ -37,6 +37,8 @@ note: most algorithm explanation is included in their PRs
 ### 8. DDPG
 
 ### X. Other Techniques
+- On-policy vs. Off-policy
+- Online Learning vs. Offline Learning
 - Self-Imitation Learning on DQN to increase the training speed
 
 ## Implemented Tools
