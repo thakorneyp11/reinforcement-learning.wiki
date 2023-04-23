@@ -29,7 +29,7 @@ note: most algorithm explanation is included in their PRs
 - Categorical Deep Q-Learning
 - Dueling Double Deep Q-Learning
 
-### Other Techniques (TODO)
+### 5. Other Techniques (TODO)
 - Self-Imitation Learning on Deep Q-Learning to increase the training speed
 
 ## Tools
