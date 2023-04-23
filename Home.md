@@ -25,6 +25,7 @@ note: most algorithm explanation is included in their PRs
 - Double Deep Q-Learning
 - Dueling Deep Q-Learning
 - Dueling Double Deep Q-Learning
+- Self-Imitation Learning on Deep Q-Learning to increase the training speed
 
 ## Others
 ### 1. Custom Gridworld environment
