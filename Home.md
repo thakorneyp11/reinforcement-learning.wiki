@@ -18,6 +18,11 @@ note: most algorithm explanation is included in their PRs
 - Copy of above scripts as importable classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
 - Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
+### 4. Deep Q-Learning (TODO)
+- Deep Q-Learning
+- Double Deep Q-Learning
+- Dueling Double Deep Q-Learning
+
 ## Others
 ### 1. Custom Gridworld environment
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add custom Gridworld environment and Monte Carlo algorithm
