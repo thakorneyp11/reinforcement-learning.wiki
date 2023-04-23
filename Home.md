@@ -21,6 +21,7 @@ note: most algorithm explanation is included in their PRs
 ### 4. Deep Q-Learning (TODO)
 - Deep Q-Learning
 - Double Deep Q-Learning
+- Dueling Deep Q-Learning
 - Dueling Double Deep Q-Learning
 
 ## Others
