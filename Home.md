@@ -28,6 +28,7 @@ note: most algorithm explanation is included in their PRs
 ### 1. Custom Gridworld environment
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add custom Gridworld environment and Monte Carlo algorithm
 - Custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
+- ref: https://github.com/linesd/tabular-methods
 
 ### 2. ONNX model conversion and usage
 - (PR [#3](https://github.com/thakorneyp11/reinforcement-learning/pull/3)) Feat: add algorithm conversion to ONNX format
