@@ -42,6 +42,11 @@ note: most algorithm explanation is included in their PRs
 - Online Learning vs. Offline Learning
 - Self-Imitation Learning on DQN to increase the training speed
 
+## Advanced Implemented Algorithms
+### 1. Hierarchical Reinforcement Learning
+
+### 2. Multi-Agent Reinforcement Learning
+
 ## Implemented Tools
 ### 1. Custom Gridworld environment
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
