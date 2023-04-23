@@ -21,16 +21,22 @@ note: most algorithm explanation is included in their PRs
 ### 4. Deep Q-Learning
 - (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
 - Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
-- N-step Deep Q-Network (TODO)
-- Categorical Deep Q-Network (TODO)
-- Double Deep Q-Network (TODO)
-- Dueling Deep Q-Network (TODO)
-- Dueling Double Deep Q-Network (TODO)
+- N-step Deep Q-Network
+- Categorical Deep Q-Network
+- Double Deep Q-Network
+- Dueling Deep Q-Network
+- Dueling Double Deep Q-Network
 
-### 5. Policy Gradient (TODO)
+### 5. Policy Gradient
 - ref: https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754
 
-### X. Other Techniques (TODO)
+### 6. Proximal Policy Optimization (PPO)
+
+### 7. A2C / A3C
+
+### 8. DDPG
+
+### X. Other Techniques
 - Self-Imitation Learning on DQN to increase the training speed
 
 ## Tools
