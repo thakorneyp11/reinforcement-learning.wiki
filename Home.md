@@ -3,7 +3,7 @@ note: most algorithm explanation is included in their PRs
 
 ### 1. Cross Entropy method
 - (PR [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4)) Feat: add Cross Entropy method on Cartpole environment
-- cross entropy method on CartPole environment: [cross_entropy/cross_entropy_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb)
+- Cross Entropy method on CartPole environment: [cross_entropy/cross_entropy_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb)
 
 ### 2. Monte Carlo
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm
@@ -14,9 +14,9 @@ note: most algorithm explanation is included in their PRs
 ### 3. Temporal Difference
 - (PR [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)) Feat: add Temporal Difference algorithm
 - (PR [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)) Feat: add Double Q-Learning on Taxi environment
-- script: [temporal_difference/sarsa_cliffwalking.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb)
-- script: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
-- script: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
+- N-step SARSA, SARSAmax, Expected SARSA on CliffWalking environment: [temporal_difference/sarsa_cliffwalking.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb)
+- copy of above scripts as importable Classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
+- Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
 ## Others
 ### 1. Custom Gridworld environment
