@@ -15,14 +15,14 @@ note: most algorithm explanation is included in their PRs
 - (PR [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)) Feat: add Temporal Difference algorithm
 - (PR [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)) Feat: add Double Q-Learning on Taxi environment
 - N-step SARSA, SARSAmax, Expected SARSA on CliffWalking environment: [temporal_difference/sarsa_cliffwalking.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb)
-- copy of above scripts as importable Classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
+- Copy of above scripts as importable classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
 - Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
 ## Others
 ### 1. Custom Gridworld environment
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add custom Gridworld environment and Monte Carlo algorithm
-- custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
+- Custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
 
 ### 2. ONNX model conversion and usage
 - (PR [#3](https://github.com/thakorneyp11/reinforcement-learning/pull/3)) Feat: add algorithm conversion to ONNX format
-- sample model conversion and usage script: [onnx_export/sample_ppo.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/onnx_export/sample_ppo.ipynb)
+- Sample model conversion and usage script: [onnx_export/sample_ppo.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/onnx_export/sample_ppo.ipynb)
