@@ -7,9 +7,16 @@ note: most algorithm explanation is included in their PRs
 
 ### 2. Monte Carlo
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm
+- MC Prediction on custom Gridworld environment: [monte_carlo/mc_prediction.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb)
+- MC Control on custom Gridworld environment: [monte_carlo/mc_control.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb)
+- MC Control on FrozenLake environment: [monte_carlo/mc_control_frozenlake.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb)
 
 ### 3. Temporal Difference
-
+- (PR [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)) Feat: add Temporal Difference algorithm
+- (PR [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)) Feat: add Double Q-Learning on Taxi environment
+- script: [temporal_difference/sarsa_cliffwalking.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb)
+- script: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
+- script: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
 ## Others
 ### 1. Custom Gridworld environment
