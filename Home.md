@@ -39,7 +39,7 @@ note: most algorithm explanation is included in their PRs
 ### X. Other Techniques
 - Self-Imitation Learning on DQN to increase the training speed
 
-## Tools
+## Implemented Tools
 ### 1. Custom Gridworld environment
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
 - Custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
