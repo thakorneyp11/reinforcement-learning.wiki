@@ -19,15 +19,15 @@ note: most algorithm explanation is included in their PRs
 - Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
 ### 4. Deep Q-Learning (TODO)
-- Deep Q-Learning
+- Deep Q-Network (DQN)
   - ref: https://towardsdatascience.com/deep-q-network-with-pytorch-146bfa939dfe
   - ref: https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
   - ref: https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b
-- Double Deep Q-Learning
-- Dueling Deep Q-Learning
-- N-step Deep Q-Learning
-- Categorical Deep Q-Learning
-- Dueling Double Deep Q-Learning
+- N-step Deep Q-Network
+- Categorical Deep Q-Network
+- Double Deep Q-Network
+- Dueling Deep Q-Network
+- Dueling Double Deep Q-Network
 
 ### 5. Other Techniques (TODO)
 - Self-Imitation Learning on Deep Q-Learning to increase the training speed
