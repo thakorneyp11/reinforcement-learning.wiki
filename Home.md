@@ -22,14 +22,17 @@ note: most algorithm explanation is included in their PRs
 - Deep Q-Learning
   - ref: https://towardsdatascience.com/deep-q-network-with-pytorch-146bfa939dfe
   - ref: https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
+  - ref: https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b
 - Double Deep Q-Learning
 - Dueling Deep Q-Learning
 - N-step Deep Q-Learning
 - Categorical Deep Q-Learning
 - Dueling Double Deep Q-Learning
+
+### Other Techniques (TODO)
 - Self-Imitation Learning on Deep Q-Learning to increase the training speed
 
-## Others
+## Tools
 ### 1. Custom Gridworld environment
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add custom Gridworld environment and Monte Carlo algorithm
 - Custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
