@@ -18,18 +18,21 @@ note: most algorithm explanation is included in their PRs
 - Copy of above scripts as importable classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
 - Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
-### 4. Deep Q-Learning (TODO)
+### 4. Deep Q-Learning
 - Deep Q-Network (DQN)
   - ref: https://towardsdatascience.com/deep-q-network-with-pytorch-146bfa939dfe
   - ref: https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
   - ref: https://towardsdatascience.com/reinforcement-learning-explained-visually-part-5-deep-q-networks-step-by-step-5a5317197f4b
-- N-step Deep Q-Network
-- Categorical Deep Q-Network
-- Double Deep Q-Network
-- Dueling Deep Q-Network
-- Dueling Double Deep Q-Network
+- N-step Deep Q-Network (TODO)
+- Categorical Deep Q-Network (TODO)
+- Double Deep Q-Network (TODO)
+- Dueling Deep Q-Network (TODO)
+- Dueling Double Deep Q-Network (TODO)
 
-### 5. Other Techniques (TODO)
+### 5. Policy Gradient (TODO)
+- ref: https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754
+
+### X. Other Techniques (TODO)
 - Self-Imitation Learning on DQN to increase the training speed
 
 ## Tools
