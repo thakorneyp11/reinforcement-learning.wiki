@@ -30,7 +30,7 @@ note: most algorithm explanation is included in their PRs
 - Dueling Double Deep Q-Network
 
 ### 5. Other Techniques (TODO)
-- Self-Imitation Learning on Deep Q-Learning to increase the training speed
+- Self-Imitation Learning on DQN to increase the training speed
 
 ## Tools
 ### 1. Custom Gridworld environment
