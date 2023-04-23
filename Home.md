@@ -1,4 +1,4 @@
-## Implemented Algorithms
+## Basic Algorithms
 note: most algorithm explanation is included in their PRs
 
 ### 1. Cross Entropy method
@@ -42,12 +42,12 @@ note: most algorithm explanation is included in their PRs
 - Online Learning vs. Offline Learning
 - Self-Imitation Learning on DQN to increase the training speed
 
-## Advanced Implemented Algorithms
+## Advanced Algorithms
 ### 1. Hierarchical Reinforcement Learning
 
 ### 2. Multi-Agent Reinforcement Learning
 
-## Implemented Tools
+## Tools
 ### 1. Custom Gridworld environment
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
 - Custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
