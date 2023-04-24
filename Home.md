@@ -53,9 +53,8 @@ note: most algorithm explanation is included in their PRs
 - <del>Self-Imitation Learning on DQN to increase the training speed</del>
 
 ## Advanced Algorithms
-### 1. Hierarchical Reinforcement Learning
-
-### 2. Multi-Agent Reinforcement Learning
+- Hierarchical Reinforcement Learning
+- Multi-Agent Reinforcement Learning
 
 ## Tools
 ### 1. Custom Gridworld environment
