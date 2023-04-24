@@ -21,7 +21,7 @@ note: most algorithm explanation is included in their PRs
 ### 4. Function Approximation
 - Function Approximation on MountainCar environment: [ref github](https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation)
 
-### 5. Deep Q-Learning
+### 5. Deep Q-Networks
 - (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
 - Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
 - <del>N-step Deep Q-Network</del>
