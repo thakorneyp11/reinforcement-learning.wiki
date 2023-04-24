@@ -37,6 +37,7 @@ note: most algorithm explanation is included in their PRs
 - Vanilla Policy Gradient: [ref1](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754), [ref2](https://spinningup.openai.com/en/latest/algorithms/vpg.html)
 - Trust Region Policy Optimization (TRPO)
 - Proximal Policy Optimization (PPO)
+- ref: https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
 
 ### 8. Actor-Critic (AC)
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
