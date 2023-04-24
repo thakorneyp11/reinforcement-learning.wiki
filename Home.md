@@ -19,8 +19,7 @@ note: most algorithm explanation is included in their PRs
 - Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
 ### 4. Function Approximation
-- Introducing Function Approximation
-  - ref: https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation
+- Function Approximation on MountainCar environment: [ref github](https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation)
 
 ### 5. Deep Q-Learning
 - (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
