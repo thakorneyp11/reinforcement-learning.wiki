@@ -47,7 +47,7 @@ note: most algorithm explanation is included in their PRs
 - <del>Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)</del>
 - <del>Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)</del>
 
-### 10. Other Techniques
+### X. Other Techniques
 - On-policy vs. Off-policy
 - Online Learning vs. Offline Learning
 - <del>Self-Imitation Learning on DQN to increase the training speed</del>
