@@ -32,18 +32,18 @@ note: most algorithm explanation is included in their PRs
 - Dueling Double Deep Q-Network
 
 ### 6. Policy Gradient
-- ref: https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754
-
-### 7. Proximal Policy Optimization (PPO)
+- Vanilla Policy Gradient: [ref](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754)
+- Trust Region Policy Optimization (TRPO)
+- Proximal Policy Optimization (PPO)
 
 ### 8. Actor-Critic (AC)
-- A2C
-- A3C
+- Asynchronous Advantage Actor Critic (A3C)
+- Advantage Actor Critic (A2C)
 
 ### 9. Deep Deterministic Policy Gradient (DDPG)
 - Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)
-- Twin Delayed DDPG (TD3) [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)
-- Soft Actor Critic (SAC) [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)
+- Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)
+- Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)
 
 ### X. Other Techniques
 - Dynamic Programming: Value iteration, Policy iteration
