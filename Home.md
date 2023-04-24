@@ -18,30 +18,32 @@ note: most algorithm explanation is included in their PRs
 - Copy of above scripts as importable classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
 - Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
-### 4. Deep Q-Learning
-- (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
-- Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
+### 4. Function Approximation
 - Introducing Function Approximation
   - ref: https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation
+
+### 5. Deep Q-Learning
+- (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
+- Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
 - N-step Deep Q-Network
 - Categorical Deep Q-Network
 - Double Deep Q-Network
 - Dueling Deep Q-Network
 - Dueling Double Deep Q-Network
 
-### 5. Policy Gradient
+### 6. Policy Gradient
 - ref: https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754
 
-### 6. Proximal Policy Optimization (PPO)
+### 7. Proximal Policy Optimization (PPO)
 
-### 7. Actor-Critic (AC)
+### 8. Actor-Critic (AC)
 - A2C
 - A3C
 
-### 8. DDPG
-- DDPG
-- SAC
-- T3D
+### 9. Deep Deterministic Policy Gradient (DDPG)
+- Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)
+- Twin Delayed DDPG (TD3) [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)
+- Soft Actor Critic (SAC) [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)
 
 ### X. Other Techniques
 - Dynamic Programming: Value iteration, Policy iteration
