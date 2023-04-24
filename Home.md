@@ -24,25 +24,25 @@ note: most algorithm explanation is included in their PRs
 ### 5. Deep Q-Learning
 - (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
 - Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
-- N-step Deep Q-Network
-- Categorical Deep Q-Network
-- Double Deep Q-Network
-- Dueling Deep Q-Network
-- Dueling Double Deep Q-Network
+- <del>N-step Deep Q-Network</del>
+- <del>Categorical Deep Q-Network</del>
+- <del>Double Deep Q-Network</del>
+- <del>Dueling Deep Q-Network</del>
+- <del>Dueling Double Deep Q-Network</del>
 
 ### 6. Policy Gradient
 - Vanilla Policy Gradient: [ref1](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754), [ref2](https://spinningup.openai.com/en/latest/algorithms/vpg.html)
-- Trust Region Policy Optimization (TRPO)
-- Proximal Policy Optimization (PPO)
+- <del>Trust Region Policy Optimization (TRPO)</del>
+- <del>Proximal Policy Optimization (PPO)</del>
 
 ### 7. Actor-Critic (AC)
-- Asynchronous Advantage Actor Critic (A3C)
-- Advantage Actor Critic (A2C)
+- <del>Asynchronous Advantage Actor Critic (A3C)</del>
+- <del>Advantage Actor Critic (A2C)</del>
 
 ### 8. Deep Deterministic Policy Gradient (DDPG)
-- Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)
-- Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)
-- Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)
+- <del>Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)</del>
+- <del>Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)</del>
+- <del>Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)</del>
 
 ### X. Other Techniques
 - Dynamic Programming: Value iteration, Policy iteration
