@@ -34,7 +34,9 @@ note: most algorithm explanation is included in their PRs
 
 ### 6. Proximal Policy Optimization (PPO)
 
-### 7. A2C / A3C
+### 7. Actor-Critic (AC)
+- A2C
+- A3C
 
 ### 8. DDPG
 
