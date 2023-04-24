@@ -1,27 +1,30 @@
 ## Basic Algorithms
 note: most algorithm explanation is included in their PRs
 
-### 1. Cross Entropy method
+### 1. Dynamic Programming method
+- <del>Dynamic Programming: Value iteration, Policy iteration</del>
+
+### 2. Cross Entropy method
 - (PR [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4)) Feat: add Cross Entropy method on Cartpole environment
 - Cross Entropy method on CartPole environment: [cross_entropy/cross_entropy_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb)
 
-### 2. Monte Carlo
+### 3. Monte Carlo
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
 - MC Prediction on custom Gridworld environment: [monte_carlo/mc_prediction.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb)
 - MC Control on custom Gridworld environment: [monte_carlo/mc_control.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb)
 - MC Control on FrozenLake environment: [monte_carlo/mc_control_frozenlake.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb)
 
-### 3. Temporal Difference
+### 4. Temporal Difference
 - (PR [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)) Feat: add Temporal Difference algorithm
 - (PR [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)) Feat: add Double Q-Learning on Taxi environment
 - N-step SARSA, SARSAmax, Expected SARSA on CliffWalking environment: [temporal_difference/sarsa_cliffwalking.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb)
 - Copy of above scripts as importable classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
 - Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
 
-### 4. Function Approximation
+### 5. Function Approximation
 - Function Approximation on MountainCar environment: [ref github](https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation)
 
-### 5. Deep Q-Networks
+### 6. Deep Q-Networks
 - (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
 - Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
 - <del>N-step Deep Q-Network</del>
@@ -30,22 +33,21 @@ note: most algorithm explanation is included in their PRs
 - <del>Dueling Deep Q-Network</del>
 - <del>Dueling Double Deep Q-Network</del>
 
-### 6. Policy Gradient
+### 7. Policy Gradient
 - Vanilla Policy Gradient: [ref1](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754), [ref2](https://spinningup.openai.com/en/latest/algorithms/vpg.html)
 - Trust Region Policy Optimization (TRPO)
 - Proximal Policy Optimization (PPO)
 
-### 7. Actor-Critic (AC)
+### 8. Actor-Critic (AC)
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
 - <del>Advantage Actor Critic (A2C)</del>
 
-### 8. Deep Deterministic Policy Gradient (DDPG)
+### 9. Deep Deterministic Policy Gradient (DDPG)
 - <del>Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)</del>
 - <del>Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)</del>
 - <del>Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)</del>
 
-### X. Other Techniques
-- <del>Dynamic Programming: Value iteration, Policy iteration</del>
+### 10. Other Techniques
 - On-policy vs. Off-policy
 - Online Learning vs. Offline Learning
 - <del>Self-Imitation Learning on DQN to increase the training speed</del>
