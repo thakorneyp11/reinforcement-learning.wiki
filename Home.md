@@ -32,8 +32,8 @@ note: most algorithm explanation is included in their PRs
 
 ### 6. Policy Gradient
 - Vanilla Policy Gradient: [ref1](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754), [ref2](https://spinningup.openai.com/en/latest/algorithms/vpg.html)
-- <del>Trust Region Policy Optimization (TRPO)</del>
-- <del>Proximal Policy Optimization (PPO)</del>
+- Trust Region Policy Optimization (TRPO)
+- Proximal Policy Optimization (PPO)
 
 ### 7. Actor-Critic (AC)
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
@@ -45,10 +45,10 @@ note: most algorithm explanation is included in their PRs
 - <del>Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)</del>
 
 ### X. Other Techniques
-- Dynamic Programming: Value iteration, Policy iteration
+- <del>Dynamic Programming: Value iteration, Policy iteration</del>
 - On-policy vs. Off-policy
 - Online Learning vs. Offline Learning
-- Self-Imitation Learning on DQN to increase the training speed
+- <del>Self-Imitation Learning on DQN to increase the training speed</del>
 
 ## Advanced Algorithms
 ### 1. Hierarchical Reinforcement Learning
