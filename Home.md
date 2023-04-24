@@ -38,6 +38,8 @@ note: most algorithm explanation is included in their PRs
 - Trust Region Policy Optimization (TRPO)
 - Proximal Policy Optimization (PPO)
 - ref: https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
+- ref: https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
+- ref: https://jonathan-hui.medium.com/rl-proximal-policy-optimization-ppo-explained-77f014ec3f12
 
 ### 8. Actor-Critic (AC)
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
