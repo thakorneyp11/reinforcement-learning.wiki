@@ -39,6 +39,9 @@ note: most algorithm explanation is included in their PRs
 - A3C
 
 ### 8. DDPG
+- DDPG
+- SAC
+- T3D
 
 ### X. Other Techniques
 - Dynamic Programming: Value iteration, Policy iteration
