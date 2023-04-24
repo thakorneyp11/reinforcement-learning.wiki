@@ -36,11 +36,11 @@ note: most algorithm explanation is included in their PRs
 - Trust Region Policy Optimization (TRPO)
 - Proximal Policy Optimization (PPO)
 
-### 8. Actor-Critic (AC)
+### 7. Actor-Critic (AC)
 - Asynchronous Advantage Actor Critic (A3C)
 - Advantage Actor Critic (A2C)
 
-### 9. Deep Deterministic Policy Gradient (DDPG)
+### 8. Deep Deterministic Policy Gradient (DDPG)
 - Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)
 - Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)
 - Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)
