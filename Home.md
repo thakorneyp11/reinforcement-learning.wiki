@@ -21,6 +21,8 @@ note: most algorithm explanation is included in their PRs
 ### 4. Deep Q-Learning
 - (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
 - Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
+- Introducing Function Approximation (TODO)
+  - ref: https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation
 - N-step Deep Q-Network
 - Categorical Deep Q-Network
 - Double Deep Q-Network
