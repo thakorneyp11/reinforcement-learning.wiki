@@ -40,6 +40,7 @@ note: most algorithm explanation is included in their PRs
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
 - ref: PPO https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
 - ref: PPO explanation https://jonathan-hui.medium.com/rl-proximal-policy-optimization-ppo-explained-77f014ec3f12
+- ref: PPO from scratch https://iclr-blog-track.github.io/2022/03/25/ppo-implementation-details/
 
 ### 8. Actor-Critic (AC)
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
