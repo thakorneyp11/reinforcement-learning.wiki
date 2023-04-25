@@ -34,7 +34,7 @@ note: most algorithm explanation is included in their PRs
 - <del>Dueling Double Deep Q-Network</del>
 
 ### 7. Policy Gradient
-- Vanilla Policy Gradient: [ref1](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754), [ref2](https://spinningup.openai.com/en/latest/algorithms/vpg.html), [ref3](https://towardsdatascience.com/policy-gradient-methods-104c783251e0)
+- REINFORCE: Vanilla Policy Gradient: [ref1](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754), [ref2](https://spinningup.openai.com/en/latest/algorithms/vpg.html), [ref3](https://towardsdatascience.com/policy-gradient-methods-104c783251e0)
 - <del>Trust Region Policy Optimization (TRPO)</del>
 - Proximal Policy Optimization (PPO)
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
