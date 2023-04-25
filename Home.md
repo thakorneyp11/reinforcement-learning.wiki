@@ -53,6 +53,7 @@ note: most algorithm explanation is included in their PRs
 ### X. Other Techniques
 - On-policy vs. Off-policy
 - Online Learning vs. Offline Learning
+- <del>Exploration techniques<del>
 - <del>Self-Imitation Learning on DQN to increase the training speed</del>
 
 ## Advanced Algorithms
