@@ -35,11 +35,11 @@ note: most algorithm explanation is included in their PRs
 
 ### 7. Policy Gradient
 - Vanilla Policy Gradient: [ref1](https://towardsdatascience.com/reinforcement-learning-explained-visually-part-6-policy-gradients-step-by-step-f9f448e73754), [ref2](https://spinningup.openai.com/en/latest/algorithms/vpg.html)
-- Trust Region Policy Optimization (TRPO)
+- <del>Trust Region Policy Optimization (TRPO)</del>
 - Proximal Policy Optimization (PPO)
-- ref: https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
-- ref: https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
-- ref: https://jonathan-hui.medium.com/rl-proximal-policy-optimization-ppo-explained-77f014ec3f12
+- ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
+- ref: PPO https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
+- ref: PPO explanation https://jonathan-hui.medium.com/rl-proximal-policy-optimization-ppo-explained-77f014ec3f12
 
 ### 8. Actor-Critic (AC)
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
