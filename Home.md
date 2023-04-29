@@ -35,7 +35,10 @@ note: most algorithm explanation is included in their PRs
 
 ### 7. Policy Gradient
 - (PR [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8)) Feat: add REINFORCE algorithm on LunarLander environment
-- REINFORCE (Vanilla Policy Gradient) on Lunarlander environment: [policy_gradient/reinforce_lunarlander.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_lunarlander.ipynb)
+- (PR [#9](https://github.com/thakorneyp11/reinforcement-learning/pull/9)) Feat: add REINFORCE for CartPole environment
+- REINFORCE (Vanilla Policy Gradient) on Lunarlander environment: [policy_gradient/reinforce_lunarlander.ipynb]
+- REINFORCE (Vanilla Policy Gradient) on CartPole environment: [policy_gradient/reinforce_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_lunarlander.ipynb)
+
 - <del>Trust Region Policy Optimization (TRPO)</del>
 - Proximal Policy Optimization (PPO)
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
