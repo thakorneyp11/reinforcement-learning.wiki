@@ -67,6 +67,11 @@ note: most algorithm explanation is included in their PRs
 - Online Learning vs. Offline Learning
 - <del>Exploration techniques<del>
 - <del>Self-Imitation Learning on DQN to increase the training speed</del>
+- https://docs.cleanrl.dev/
+- https://docs.ray.io/en/latest/rllib/index.html#
+- https://tianshou.readthedocs.io/en/master/
+- https://github.com/thu-ml/tianshou/blob/master/docs/index.rst
+- https://github.com/tinkoff-ai/CORL
 
 ## Advanced Algorithms
 - Hierarchical Reinforcement Learning
