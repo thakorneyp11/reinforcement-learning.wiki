@@ -52,6 +52,7 @@ note: most algorithm explanation is included in their PRs
 - Q Actor Critic
 - TD Actor Critic
 - Advantage Actor Critic (A2C)
+- Advantage Actor Critic (A2C) in continuous actions
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
 - ref: https://towardsdatascience.com/understanding-actor-critic-methods-931b97b6df3f
 - ref: https://medium.com/intro-to-artificial-intelligence/the-actor-critic-reinforcement-learning-algorithm-c8095a655c14
