@@ -49,6 +49,8 @@ note: most algorithm explanation is included in their PRs
 - ref: https://towardsdatascience.com/proximal-policy-optimization-ppo-explained-abed1952457b
 
 ### 8. Actor-Critic (AC)
+- Q Actor Critic
+- TD Actor Critic
 - Advantage Actor Critic (A2C)
 - <del>Asynchronous Advantage Actor Critic (A3C)</del>
 - ref: https://towardsdatascience.com/understanding-actor-critic-methods-931b97b6df3f
