@@ -39,6 +39,7 @@ note: most algorithm explanation is included in their PRs
 - REINFORCE on Lunarlander environment: [policy_gradient/reinforce_lunarlander.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_lunarlander.ipynb)
 - REINFORCE on CartPole environment: [policy_gradient/reinforce_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_cartpole.ipynb)
 - REINFORCE for continuous action space
+- REINFORCE with baseline
 - <del>Trust Region Policy Optimization (TRPO)</del>
 - Proximal Policy Optimization (PPO)
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
