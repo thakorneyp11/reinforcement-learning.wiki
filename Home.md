@@ -65,6 +65,7 @@ note: most algorithm explanation is included in their PRs
 - <del>Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)</del>
 - <del>Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)</del>
 - <del>Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)</del>
+- https://github.com/trackmania-rl/tmrl
 
 ### X. Other Techniques
 - On-policy vs. Off-policy
