@@ -77,6 +77,7 @@ note: most algorithm explanation is included in their PRs
 - https://tianshou.readthedocs.io/en/master/
 - https://github.com/thu-ml/tianshou/blob/master/docs/index.rst
 - https://github.com/tinkoff-ai/CORL
+- http://github.com/HumanCompatibleAI/imitation
 
 ## Advanced Algorithms
 - Hierarchical Reinforcement Learning
