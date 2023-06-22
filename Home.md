@@ -1,12 +1,16 @@
-## Basic Algorithms
+## Algorithms Implemented
 note: most algorithm explanation is included in their PRs
 
-### 1. Dynamic Programming method
-- <del>Dynamic Programming: Value iteration, Policy iteration</del>
-
-### 2. Cross Entropy method
-- (PR [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4)) Feat: add Cross Entropy method on Cartpole environment
-- Cross Entropy method on CartPole environment: [cross_entropy/cross_entropy_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb)
+| Algorithm | Variants Implemented | PR |
+| -- | -- | -- |
+| **1. Dynamic Programming** | |
+| Value iteration | - | |
+| Policy iteration | - | |
+| **2. Cross Entropy method** | |
+| Cross Entropy method on CartPole environment | [cross_entropy/cross_entropy_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
+| **3. Monte Carlo** | | |
+| | | |
+| | | |
 
 ### 3. Monte Carlo
 - (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
