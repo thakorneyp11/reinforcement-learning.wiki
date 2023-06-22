@@ -7,9 +7,9 @@ note: most algorithm explanation is included in their PRs
 | Value iteration | - | | |
 | Policy iteration | - | | |
 | **2. Cross Entropy method** | | |
-| Cross Entropy method | cartpole| [`cross_entropy/cross_entropy_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
+| Cross Entropy method | CartPole| [`cross_entropy/cross_entropy_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
 | **3. Monte Carlo** | | | |
-| MC Prediction and Control | custom Gridworld | [`monte_carlo/mc_prediction.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb) <br /> [`monte_carlo/mc_control.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
+| MC Prediction and Control | custom gridworld | [`monte_carlo/mc_prediction.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb) <br /> [`monte_carlo/mc_control.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
 | MC Control | FrozenLake | [`monte_carlo/mc_control_frozenlake.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
 | **4. Temporal Difference** | | | |
 | Temporal Difference classes | - | [`temporal_difference/algorithms.py`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py) | [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)|
@@ -17,7 +17,7 @@ note: most algorithm explanation is included in their PRs
 | Double Q-Learning | Taxi | [`temporal_difference/double_qlearning_taxi.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb) | [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5) |
 | **5. Function Approximation** | | | |
 | Function Approximation | MountainCar | [ref github](https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation)| |
-| **Deep Q-Networks** | | | |
+| **6. Deep Q-Networks** | | | |
 | Deep Q-Networks (DQN) | MountainCar | [`dqn/dqn_mountaincar.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)| [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)|
 | N-step Deep Q-Network | | | |
 | Categorical Deep Q-Network | | | |
@@ -25,15 +25,6 @@ note: most algorithm explanation is included in their PRs
 | Dueling Deep Q-Network | | | |
 | Dueling Double Deep Q-Network | | | |
 
-
-### 6. Deep Q-Networks
-- (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
-- Deep Q-Network (DQN) on MountainCar environment: [dqn/dqn_mountaincar.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)
-- <del>N-step Deep Q-Network</del>
-- <del>Categorical Deep Q-Network</del>
-- <del>Double Deep Q-Network</del>
-- <del>Dueling Deep Q-Network</del>
-- <del>Dueling Double Deep Q-Network</del>
 
 ### 7. Policy Gradient
 - (PR [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8)) Feat: add REINFORCE algorithm on LunarLander environment
