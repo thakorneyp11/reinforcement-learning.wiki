@@ -1,31 +1,30 @@
 ## Algorithms Implemented
 note: most algorithm explanation is included in their PRs
 
-| Algorithm | Variants Implemented | PR |
-| -- | -- | -- |
+| Algorithm | Environment | Variants Implemented | PR |
+| -- | -- | -- | -- |
 | **1. Dynamic Programming** | |
-| Value iteration | - | |
-| Policy iteration | - | |
-| **2. Cross Entropy method** | |
-| Cross Entropy method on CartPole environment | [`cross_entropy/cross_entropy_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
-| **3. Monte Carlo** | | |
-| MC Prediction and Control on custom Gridworld environment | [`monte_carlo/mc_prediction.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb) <br /> [`monte_carlo/mc_control.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
-| MC Control on FrozenLake environment | [`monte_carlo/mc_control_frozenlake.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
-| **4. Temporal Difference** | | |
-| importable class | [`temporal_difference/algorithms.py`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py) | [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)|
-| N-step SARSA, SARSAmax, Expected SARSA on CliffWalking environment | [`temporal_difference/sarsa_cliffwalking.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb) | [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)|
-| Double Q-Learning on Taxi environment | [`temporal_difference/double_qlearning_taxi.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb) | [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5) |
+| Value iteration | - | | |
+| Policy iteration | - | | |
+| **2. Cross Entropy method** | | |
+| Cross Entropy method | cartpole| [`cross_entropy/cross_entropy_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
+| **3. Monte Carlo** | | | |
+| MC Prediction and Control | custom Gridworld | [`monte_carlo/mc_prediction.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb) <br /> [`monte_carlo/mc_control.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
+| MC Control | FrozenLake | [`monte_carlo/mc_control_frozenlake.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
+| **4. Temporal Difference** | | | |
+| Temporal Difference classes | - | [`temporal_difference/algorithms.py`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py) | [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)|
+| N-step SARSA, SARSAmax, Expected SARSA | CliffWalking | [`temporal_difference/sarsa_cliffwalking.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb) | [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)|
+| Double Q-Learning | Taxi | [`temporal_difference/double_qlearning_taxi.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb) | [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5) |
+| **5. Function Approximation** | | | |
+| Function Approximation | MountainCar | [ref github](https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation)| |
+| **Deep Q-Networks** | | | |
+| Deep Q-Networks (DQN) | MountainCar | [`dqn/dqn_mountaincar.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)| [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)|
+| N-step Deep Q-Network | | | |
+| Categorical Deep Q-Network | | | |
+| Double Deep Q-Network | | | |
+| Dueling Deep Q-Network | | | |
+| Dueling Double Deep Q-Network | | | |
 
-
-### 4. Temporal Difference
-- (PR [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)) Feat: add Temporal Difference algorithm
-- (PR [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)) Feat: add Double Q-Learning on Taxi environment
-- N-step SARSA, SARSAmax, Expected SARSA on CliffWalking environment: [temporal_difference/sarsa_cliffwalking.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/sarsa_cliffwalking.ipynb)
-- Copy of above scripts as importable classes: [temporal_difference/algorithms.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py)
-- Double Q-Learning on Taxi environment: [temporal_difference/double_qlearning_taxi.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/double_qlearning_taxi.ipynb)
-
-### 5. Function Approximation
-- Function Approximation on MountainCar environment: [ref github](https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation)
 
 ### 6. Deep Q-Networks
 - (PR [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)) Feat: add DQN algorithm on MountainCar environment
