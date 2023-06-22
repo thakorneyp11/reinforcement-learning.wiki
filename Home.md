@@ -36,7 +36,7 @@ note: most algorithm explanation is included in their PRs
 | <del>Asynchronous Advantage Actor Critic (A3C)</del> | | | |
 | Advantage Actor Critic (A2C) | | | |
 | **9. Deep Deterministic Policy Gradient (DDPG)** | | | |
-| Deep Deterministic Policy Gradient (DDPG) | [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html) | | |
+| Deep Deterministic Policy Gradient (DDPG) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html) | |
 | Twin Delayed DDPG (TD3) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html) | |
 | Soft Actor Critic (SAC) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html) | |
 
