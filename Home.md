@@ -9,7 +9,7 @@ note: most algorithm explanation is included in their PRs
 | **2. Cross Entropy method** | | |
 | Cross Entropy method | CartPole| [`cross_entropy/cross_entropy_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
 | **3. Monte Carlo** | | | |
-| MC Prediction and Control | custom gridworld | [`monte_carlo/mc_prediction.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb) <br /> [`monte_carlo/mc_control.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
+| MC Prediction and Control | custom gridworld | [`monte_carlo/mc_prediction.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb) <br/> [`monte_carlo/mc_control.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
 | MC Control | FrozenLake | [`monte_carlo/mc_control_frozenlake.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb) | [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
 | **4. Temporal Difference** | | | |
 | Temporal Difference classes | - | [`temporal_difference/algorithms.py`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/temporal_difference/algorithms.py) | [#5](https://github.com/thakorneyp11/reinforcement-learning/pull/5)|
@@ -24,17 +24,14 @@ note: most algorithm explanation is included in their PRs
 | Double Deep Q-Network | | | |
 | Dueling Deep Q-Network | | | |
 | Dueling Double Deep Q-Network | | | |
+| **7. Policy Gradient** | | | |
+| REINFORCE with discrete action space | CartPole <br/> LunarLander | [`policy_gradient/reinforce_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_cartpole.ipynb) <br/> [`policy_gradient/reinforce_lunarlander.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_lunarlander.ipynb) | [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8) [#9](https://github.com/thakorneyp11/reinforcement-learning/pull/9)|
+| REINFORCE with continuous action space | | | |
+| REINFORCE with baseline | - | [ref doc](https://medium.com/intro-to-artificial-intelligence/the-actor-critic-reinforcement-learning-algorithm-c8095a655c14)| |
+| Trust Region Policy Optimization (TRPO) | | | |
+| Proximal Policy Optimization (PPO) | | | |
 
 
-### 7. Policy Gradient
-- (PR [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8)) Feat: add REINFORCE algorithm on LunarLander environment
-- (PR [#9](https://github.com/thakorneyp11/reinforcement-learning/pull/9)) Feat: add REINFORCE for CartPole environment
-- REINFORCE on Lunarlander environment: [policy_gradient/reinforce_lunarlander.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_lunarlander.ipynb)
-- REINFORCE on CartPole environment: [policy_gradient/reinforce_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_cartpole.ipynb)
-- REINFORCE for continuous action space
-- REINFORCE with baseline: [ref doc](https://medium.com/intro-to-artificial-intelligence/the-actor-critic-reinforcement-learning-algorithm-c8095a655c14)
-- <del>Trust Region Policy Optimization (TRPO)</del>
-- Proximal Policy Optimization (PPO)
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
 - ref: PPO https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
 - ref: PPO explanation https://jonathan-hui.medium.com/rl-proximal-policy-optimization-ppo-explained-77f014ec3f12
