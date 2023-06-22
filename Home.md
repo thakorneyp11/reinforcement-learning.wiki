@@ -30,8 +30,18 @@ note: most algorithm explanation is included in their PRs
 | REINFORCE with baseline | - | [ref doc](https://medium.com/intro-to-artificial-intelligence/the-actor-critic-reinforcement-learning-algorithm-c8095a655c14)| |
 | Trust Region Policy Optimization (TRPO) | | | |
 | Proximal Policy Optimization (PPO) | | | |
+| **8. Actor-Critic (AC)** | | | |
+| Q Actor Critic | | | |
+| TD Actor Critic | | | |
+| <del>Asynchronous Advantage Actor Critic (A3C)</del> | | | |
+| Advantage Actor Critic (A2C) | | | |
+| **9. Deep Deterministic Policy Gradient (DDPG)** | | | |
+| Deep Deterministic Policy Gradient (DDPG) | [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html) | | |
+| Twin Delayed DDPG (TD3) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html) | |
+| Soft Actor Critic (SAC) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html) | |
 
 
+### 7. Policy Gradient
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
 - ref: PPO https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
 - ref: PPO explanation https://jonathan-hui.medium.com/rl-proximal-policy-optimization-ppo-explained-77f014ec3f12
@@ -40,22 +50,11 @@ note: most algorithm explanation is included in their PRs
 - ref: https://towardsdatascience.com/proximal-policy-optimization-ppo-explained-abed1952457b
 
 ### 8. Actor-Critic (AC)
-- Q Actor Critic
-- TD Actor Critic
-- Advantage Actor Critic (A2C)
-- Advantage Actor Critic (A2C) in continuous actions
-- <del>Asynchronous Advantage Actor Critic (A3C)</del>
 - ref: https://towardsdatascience.com/understanding-actor-critic-methods-931b97b6df3f
 - ref: https://medium.com/intro-to-artificial-intelligence/the-actor-critic-reinforcement-learning-algorithm-c8095a655c14
 - ref: https://huggingface.co/learn/deep-rl-course/unit6/introduction?fw=pt
 - ref: https://spikingjelly.readthedocs.io/zh_CN/0.0.0.0.8/clock_driven_en/7_a2c_cart_pole.html
 - ref: https://github.com/lucifer2859/Policy-Gradients/blob/master/actor-critic.py
-
-### 9. Deep Deterministic Policy Gradient (DDPG)
-- <del>Deep Deterministic Policy Gradient (DDPG): [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html)</del>
-- <del>Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)</del>
-- <del>Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)</del>
-- https://github.com/trackmania-rl/tmrl
 
 ### X. Other Techniques
 - On-policy vs. Off-policy
