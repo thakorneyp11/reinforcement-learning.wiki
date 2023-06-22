@@ -7,16 +7,12 @@ note: most algorithm explanation is included in their PRs
 | Value iteration | - | |
 | Policy iteration | - | |
 | **2. Cross Entropy method** | |
-| Cross Entropy method on CartPole environment | [cross_entropy/cross_entropy_cartpole.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
+| Cross Entropy method on CartPole environment | [`cross_entropy/cross_entropy_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/cross_entropy/cross_entropy_cartpole.ipynb) | [#4](https://github.com/thakorneyp11/reinforcement-learning/pull/4) |
 | **3. Monte Carlo** | | |
-| | | |
-| | | |
+| MC Prediction and Control on custom Gridworld environment | [`monte_carlo/mc_prediction.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb) <br /> [`monte_carlo/mc_control.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb) | PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
+| MC Control on FrozenLake environment | [`monte_carlo/mc_control_frozenlake.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb) | PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1) |
 
-### 3. Monte Carlo
-- (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
-- MC Prediction on custom Gridworld environment: [monte_carlo/mc_prediction.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_prediction.ipynb)
-- MC Control on custom Gridworld environment: [monte_carlo/mc_control.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control.ipynb)
-- MC Control on FrozenLake environment: [monte_carlo/mc_control_frozenlake.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/monte_carlo/mc_control_frozenlake.ipynb)
+
 
 ### 4. Temporal Difference
 - (PR [#2](https://github.com/thakorneyp11/reinforcement-learning/pull/2)) Feat: add Temporal Difference algorithm
