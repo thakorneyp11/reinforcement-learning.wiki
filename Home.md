@@ -32,8 +32,8 @@
 | **8. Actor-Critic (AC)** | | | |
 | Q Actor Critic | | | |
 | TD Actor Critic | | | |
-| Asynchronous Advantage Actor Critic (A3C) | | | |
 | Advantage Actor Critic (A2C) | | | |
+| Asynchronous Advantage Actor Critic (A3C) | | | |
 | **9. Deep Deterministic Policy Gradient (DDPG)** | | | |
 | Deep Deterministic Policy Gradient (DDPG) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html) | |
 | Twin Delayed DDPG (TD3) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html) | |
