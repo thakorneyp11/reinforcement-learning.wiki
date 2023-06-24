@@ -25,8 +25,8 @@
 | Dueling Double Deep Q-Network | | | |
 | **7. Policy Gradient** | | | |
 | REINFORCE with discrete action space | CartPole <br/> LunarLander | [`policy_gradient/reinforce_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_cartpole.ipynb) <br/> [`policy_gradient/reinforce_lunarlander.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_lunarlander.ipynb) | [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8) [#9](https://github.com/thakorneyp11/reinforcement-learning/pull/9)|
-| REINFORCE with continuous action space | | | |
 | REINFORCE with baseline | - | [ref doc](https://medium.com/intro-to-artificial-intelligence/the-actor-critic-reinforcement-learning-algorithm-c8095a655c14)| |
+| REINFORCE with continuous action space | | | |
 | Trust Region Policy Optimization (TRPO) | | | |
 | Proximal Policy Optimization (PPO) | | | |
 | **8. Actor-Critic (AC)** | | | |
