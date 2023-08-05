@@ -25,8 +25,8 @@
 | Dueling Double Deep Q-Network | | | |
 | **7. Policy Gradient** | | | |
 | REINFORCE (Monte Carlo) with discrete action space | CartPole | [`policy_gradient/reinforce_monte_carlo.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_monte_carlo.ipynb) | [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8) [#9](https://github.com/thakorneyp11/reinforcement-learning/pull/9) [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11)|
-| REINFORCE with continuous action space | MountainCarContinuous-v0 | [`policy_gradient/reinforce_continuous.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_continuous.ipynb) | [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11) |
-| REINFORCE with baseline | LunarLander-v2 | [`policy_gradient/reinforce_with_baseline.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_with_baseline.ipynb) | [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11) |
+| REINFORCE with continuous action space | MountainCarContinuous | [`policy_gradient/reinforce_continuous.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_continuous.ipynb) | [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11) |
+| REINFORCE with baseline | LunarLander | [`policy_gradient/reinforce_with_baseline.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_with_baseline.ipynb) | [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11) |
 | Trust Region Policy Optimization (TRPO) | | | |
 | Proximal Policy Optimization (PPO) | | | |
 | **8. Actor-Critic (AC)** | | | |
