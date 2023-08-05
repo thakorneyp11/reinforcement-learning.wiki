@@ -1,4 +1,4 @@
-## Algorithms Implemented
+## Basic Algorithms Implemented
 
 | Algorithm | Environment | Variants Implemented | PR |
 | -- | -- | -- | -- |
