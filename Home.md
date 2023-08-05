@@ -60,7 +60,9 @@
 | ?? | - | - | - |
 | **3. Imitation Learning (IL)** | |
 | ?? | - | - | - |
-| **4. World Model** | |
+| **4. World Model technique** | |
+| ?? | - | - | - |
+| **5. Exploration technique** | |
 | ?? | - | - | - |
 
 
@@ -76,6 +78,8 @@
 
 
 ## Other Resources
+<detail>
+
 7. Policy Gradient
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
 - ref: PPO https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
@@ -103,3 +107,4 @@
 - https://github.com/thu-ml/tianshou/blob/master/docs/index.rst
 - https://github.com/tinkoff-ai/CORL
 - http://github.com/HumanCompatibleAI/imitation
+</detail>
