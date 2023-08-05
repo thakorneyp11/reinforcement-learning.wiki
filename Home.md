@@ -40,7 +40,42 @@
 | Soft Actor Critic (SAC) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html) | |
 
 
-### Resources
+## Advanced Algorithms Implemented
+
+| Algorithm | Environment | Variants Implemented | PR |
+| -- | -- | -- | -- |
+| **1. Hierarchical RL** | |
+| ?? | - | - | - |
+| **2. Multi-Agent RL** | |
+| ?? | - | - | - |
+
+
+## Other Technique Implemented
+
+| Technique | Environment | Variants Implemented | PR |
+| -- | -- | -- | -- |
+| **1. On-policy vs. Off-policy** | |
+| ?? | - | - | - |
+| **2. Offline RL** | |
+| ?? | - | - | - |
+| **3. Imitation Learning (IL)** | |
+| ?? | - | - | - |
+| **4. World Model** | |
+| ?? | - | - | - |
+
+
+## Tools
+### 1. Custom Gridworld environment
+- (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
+- Custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
+- ref: https://github.com/linesd/tabular-methods
+
+### 2. ONNX model conversion and usage
+- (PR [#3](https://github.com/thakorneyp11/reinforcement-learning/pull/3)) Feat: add algorithm conversion to ONNX format
+- Sample model conversion and usage script: [onnx_export/sample_ppo.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/onnx_export/sample_ppo.ipynb)
+
+
+## Other Resources
 7. Policy Gradient
 - ref: All types of Policy Gradient https://lilianweng.github.io/posts/2018-04-08-policy-gradient/
 - ref: PPO https://docs.cleanrl.dev/rl-algorithms/ppo/#experiment-results_2
@@ -68,17 +103,3 @@
 - https://github.com/thu-ml/tianshou/blob/master/docs/index.rst
 - https://github.com/tinkoff-ai/CORL
 - http://github.com/HumanCompatibleAI/imitation
-
-## Advanced Algorithms
-- Hierarchical Reinforcement Learning
-- Multi-Agent Reinforcement Learning
-
-## Tools
-### 1. Custom Gridworld environment
-- (PR [#1](https://github.com/thakorneyp11/reinforcement-learning/pull/1)) Feat: add Monte Carlo algorithm and custom Gridworld environment
-- Custom Gridworld environment script: [environments/grid_world.py](https://github.com/thakorneyp11/reinforcement-learning/blob/master/environments/grid_world.py)
-- ref: https://github.com/linesd/tabular-methods
-
-### 2. ONNX model conversion and usage
-- (PR [#3](https://github.com/thakorneyp11/reinforcement-learning/pull/3)) Feat: add algorithm conversion to ONNX format
-- Sample model conversion and usage script: [onnx_export/sample_ppo.ipynb](https://github.com/thakorneyp11/reinforcement-learning/blob/master/onnx_export/sample_ppo.ipynb)
