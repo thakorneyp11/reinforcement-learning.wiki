@@ -64,6 +64,9 @@
 | ?? | - | - | - |
 | **5. Exploration technique** | |
 | ?? | - | - | - |
+| **6. Feature validation technique** | |
+| Feature Importance (SHAP) | - | - | - |
+| Feature Correlation to actions | - | - | - |
 
 
 ## Tools
