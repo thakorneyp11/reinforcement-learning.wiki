@@ -40,9 +40,8 @@
 | Algorithm | Environment | Variants Implemented | PR |
 | -- | -- | -- | -- |
 | **1. Hierarchical RL** | |
-| ?? | - | - | - |
 | **2. Multi-Agent RL** | |
-| ?? | - | - | - |
+| **2. Reinforcement Learning from Human Feedback (RLHF)** | |
 
 
 ## Other Technique Implemented
@@ -50,15 +49,10 @@
 | Technique | Environment | Variants Implemented | PR |
 | -- | -- | -- | -- |
 | **1. On-policy vs. Off-policy** | |
-| ?? | - | - | - |
 | **2. Offline RL** | |
-| ?? | - | - | - |
 | **3. Imitation Learning (IL)** | |
-| ?? | - | - | - |
 | **4. World Model technique** | |
-| ?? | - | - | - |
 | **5. Exploration technique** | |
-| ?? | - | - | - |
 | **6. Feature validation technique** | |
 | Feature Importance (SHAP) | - | - | - |
 | Feature Correlation to actions | - | - | - |
