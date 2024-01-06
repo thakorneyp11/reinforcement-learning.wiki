@@ -22,13 +22,11 @@
 | REINFORCE (Monte Carlo) with discrete action space | CartPole | [`policy_gradient/reinforce_monte_carlo.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_monte_carlo.ipynb) | [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8) [#9](https://github.com/thakorneyp11/reinforcement-learning/pull/9) [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11)|
 | REINFORCE with continuous action space | MountainCarContinuous | [`policy_gradient/reinforce_continuous.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_continuous.ipynb) | [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11) |
 | REINFORCE with baseline | LunarLander | [`policy_gradient/reinforce_with_baseline.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_with_baseline.ipynb) | [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11) |
-| Trust Region Policy Optimization (TRPO) | | | |
 | Proximal Policy Optimization (PPO) | | | |
 | **8. Actor-Critic (AC)** | | | |
 | Q Actor Critic | CartPole | [`actor_critic/actor_critic_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/actor_critic/actor_critic_cartpole.ipynb) | [#12](https://github.com/thakorneyp11/reinforcement-learning/pull/12) |
 | TD Actor Critic | CartPole | [`actor_critic/actor_critic_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/actor_critic/actor_critic_cartpole.ipynb) | [#12](https://github.com/thakorneyp11/reinforcement-learning/pull/12) |
 | Advantage Actor Critic (A2C) | CartPole | [`actor_critic/actor_critic_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/actor_critic/actor_critic_cartpole.ipynb) | [#12](https://github.com/thakorneyp11/reinforcement-learning/pull/12) |
-| Asynchronous Advantage Actor Critic (A3C) | | | |
 | **9. Deep Deterministic Policy Gradient (DDPG)** | | | |
 | Deep Deterministic Policy Gradient (DDPG) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html) | |
 | Twin Delayed DDPG (TD3) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html) | |
@@ -89,6 +87,8 @@
 - ref: https://huggingface.co/learn/deep-rl-course/unit6/introduction?fw=pt
 - ref: https://spikingjelly.readthedocs.io/zh_CN/0.0.0.0.8/clock_driven_en/7_a2c_cart_pole.html
 - ref: https://github.com/lucifer2859/Policy-Gradients/blob/master/actor-critic.py
+- Twin Delayed DDPG (TD3): [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html)
+- Soft Actor Critic (SAC): [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html)
 
 9. Other Techniques
 - On-policy vs. Off-policy
