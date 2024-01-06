@@ -30,9 +30,9 @@
 | Trust Region Policy Optimization (TRPO) | | | |
 | Proximal Policy Optimization (PPO) | | | |
 | **8. Actor-Critic (AC)** | | | |
-| Q Actor Critic | | | |
-| TD Actor Critic | | | |
-| Advantage Actor Critic (A2C) | | | |
+| Q Actor Critic | CartPole | [`actor_critic/actor_critic_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/actor_critic/actor_critic_cartpole.ipynb) | [#12](https://github.com/thakorneyp11/reinforcement-learning/pull/12) |
+| TD Actor Critic | CartPole | [`actor_critic/actor_critic_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/actor_critic/actor_critic_cartpole.ipynb) | [#12](https://github.com/thakorneyp11/reinforcement-learning/pull/12) |
+| Advantage Actor Critic (A2C) | CartPole | [`actor_critic/actor_critic_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/actor_critic/actor_critic_cartpole.ipynb) | [#12](https://github.com/thakorneyp11/reinforcement-learning/pull/12) |
 | Asynchronous Advantage Actor Critic (A3C) | | | |
 | **9. Deep Deterministic Policy Gradient (DDPG)** | | | |
 | Deep Deterministic Policy Gradient (DDPG) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html) | |
