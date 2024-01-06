@@ -29,8 +29,6 @@
 | Advantage Actor Critic (A2C) | CartPole | [`actor_critic/actor_critic_cartpole.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/actor_critic/actor_critic_cartpole.ipynb) | [#12](https://github.com/thakorneyp11/reinforcement-learning/pull/12) |
 | **9. Deep Deterministic Policy Gradient (DDPG)** | | | |
 | Deep Deterministic Policy Gradient (DDPG) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/ddpg.html) | |
-| Twin Delayed DDPG (TD3) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/td3.html) | |
-| Soft Actor Critic (SAC) | - | [ref](https://spinningup.openai.com/en/latest/algorithms/sac.html) | |
 
 
 ## Advanced Algorithms Implemented
