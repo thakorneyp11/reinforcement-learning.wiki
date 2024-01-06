@@ -18,11 +18,6 @@
 | Function Approximation | MountainCar | [ref github](https://github.com/Duane321/mutual_information/tree/main/videos/function_approximation)| |
 | **6. Deep Q-Networks** | | | |
 | Deep Q-Networks (DQN) | MountainCar | [`dqn/dqn_mountaincar.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/dqn/dqn_mountaincar.ipynb)| [#7](https://github.com/thakorneyp11/reinforcement-learning/pull/7)|
-| N-step Deep Q-Network | | | |
-| Categorical Deep Q-Network | | | |
-| Double Deep Q-Network | | | |
-| Dueling Deep Q-Network | | | |
-| Dueling Double Deep Q-Network | | | |
 | **7. Policy Gradient** | | | |
 | REINFORCE (Monte Carlo) with discrete action space | CartPole | [`policy_gradient/reinforce_monte_carlo.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_monte_carlo.ipynb) | [#8](https://github.com/thakorneyp11/reinforcement-learning/pull/8) [#9](https://github.com/thakorneyp11/reinforcement-learning/pull/9) [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11)|
 | REINFORCE with continuous action space | MountainCarContinuous | [`policy_gradient/reinforce_continuous.ipynb`](https://github.com/thakorneyp11/reinforcement-learning/blob/master/policy_gradient/reinforce_continuous.ipynb) | [#11](https://github.com/thakorneyp11/reinforcement-learning/pull/11) |
